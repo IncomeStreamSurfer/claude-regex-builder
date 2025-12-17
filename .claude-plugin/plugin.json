@@ -1,0 +1,20 @@
+{
+  "name": "claude-regex-builder",
+  "version": "1.0.0",
+  "description": "Interactive regex pattern builder skill for Claude Code",
+  "author": {
+    "name": "IncomeStreamSurfer",
+    "url": "https://github.com/IncomeStreamSurfer"
+  },
+  "homepage": "https://github.com/IncomeStreamSurfer/claude-regex-builder",
+  "repository": "https://github.com/IncomeStreamSurfer/claude-regex-builder",
+  "license": "MIT",
+  "keywords": [
+    "regex",
+    "regular-expressions",
+    "pattern-matching",
+    "text-processing",
+    "validation",
+    "parsing"
+  ]
+}
